@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Admin sahifalarni yashirish
+Disallow: /admin/
+Disallow: /api/
+Disallow: /seed
+
+# Sitemap
+Sitemap: https://flavor.uz/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1

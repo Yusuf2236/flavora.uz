@@ -1,0 +1,118 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<!-- Modern gradient background -->
+<linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF6B35"/>
+<stop offset="0.3" stop-color="#F7931E"/>
+<stop offset="0.7" stop-color="#FFD23F"/>
+<stop offset="1" stop-color="#FF6B35"/>
+</linearGradient>
+
+<!-- Plate gradient -->
+<radialGradient id="plateGradient" cx="50%" cy="50%" r="50%" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFFFFF"/>
+<stop offset="0.8" stop-color="#F8F9FA"/>
+<stop offset="1" stop-color="#E9ECEF"/>
+</radialGradient>
+
+<!-- Shadow filter -->
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+<feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.25"/>
+</filter>
+
+<!-- Glow effect -->
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+<feMerge> 
+<feMergeNode in="coloredBlur"/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+</defs>
+
+<!-- Background with subtle animation -->
+<circle cx="16" cy="16" r="16" fill="url(#bgGradient)">
+<animate attributeName="r" values="16;16.5;16" dur="4s" repeatCount="indefinite"/>
+</circle>
+
+<!-- Main plate -->
+<ellipse cx="16" cy="18" rx="11" ry="7" fill="url(#plateGradient)" filter="url(#shadow)"/>
+
+<!-- F Letter - Modern and bold -->
+<g transform="translate(6, 4)">
+<!-- F letter main structure -->
+<rect x="0" y="0" width="4" height="20" fill="white" rx="2" filter="url(#glow)"/>
+<rect x="0" y="0" width="14" height="4" fill="white" rx="2" filter="url(#glow)"/>
+<rect x="0" y="8" width="10" height="4" fill="white" rx="2" filter="url(#glow)"/>
+
+<!-- Food icons integrated into F -->
+<!-- Pizza slice on top right -->
+<g transform="translate(16, 2)">
+<path d="M0 0 L4 0 L2 4 Z" fill="#FF6B35" opacity="0.9">
+<animateTransform attributeName="transform" type="rotate" values="0 2 2;10 2 2;0 2 2" dur="3s" repeatCount="indefinite"/>
+</path>
+<!-- Pizza toppings -->
+<circle cx="1" cy="1" r="0.3" fill="#8B4513"/>
+<circle cx="3" cy="1" r="0.3" fill="#228B22"/>
+</g>
+
+<!-- Burger on middle right -->
+<g transform="translate(12, 10)">
+<rect x="0" y="0" width="3" height="1.5" fill="#8B4513" rx="0.3">
+<animate attributeName="y" values="0;-0.2;0" dur="2s" repeatCount="indefinite"/>
+</rect>
+<rect x="-0.5" y="1.5" width="4" height="0.8" fill="#DEB887" rx="0.2"/>
+<rect x="-0.3" y="2.3" width="3.6" height="0.8" fill="#228B22" rx="0.2"/>
+</g>
+
+<!-- Drink on bottom right -->
+<g transform="translate(14, 16)">
+<rect x="0" y="0" width="2" height="4" fill="#4A90E2" rx="0.5">
+<animate attributeName="height" values="4;5;4" dur="2.5s" repeatCount="indefinite"/>
+</rect>
+<rect x="-0.5" y="4" width="3" height="0.5" fill="#87CEEB" rx="0.2"/>
+</g>
+</g>
+
+<!-- Animated steam effects -->
+<g opacity="0.7">
+<path d="M6 8 Q7 5 8 8 Q9 5 10 8" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round">
+<animate attributeName="opacity" values="0.7;0.2;0.7" dur="2s" repeatCount="indefinite"/>
+<animate attributeName="d" values="M6 8 Q7 5 8 8 Q9 5 10 8;M6 8 Q7 6 8 8 Q9 6 10 8;M6 8 Q7 5 8 8 Q9 5 10 8" dur="2s" repeatCount="indefinite"/>
+</path>
+<path d="M22 8 Q23 5 24 8 Q25 5 26 8" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round">
+<animate attributeName="opacity" values="0.2;0.7;0.2" dur="2.2s" repeatCount="indefinite"/>
+<animate attributeName="d" values="M22 8 Q23 5 24 8 Q25 5 26 8;M22 8 Q23 6 24 8 Q25 6 26 8;M22 8 Q23 5 24 8 Q25 5 26 8" dur="2.2s" repeatCount="indefinite"/>
+</path>
+<path d="M14 6 Q15 3 16 6 Q17 3 18 6" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round">
+<animate attributeName="opacity" values="0.5;0.8;0.5" dur="1.8s" repeatCount="indefinite"/>
+<animate attributeName="d" values="M14 6 Q15 3 16 6 Q17 3 18 6;M14 6 Q15 4 16 6 Q17 4 18 6;M14 6 Q15 3 16 6 Q17 3 18 6" dur="1.8s" repeatCount="indefinite"/>
+</path>
+</g>
+
+<!-- Sparkle effects around the icon -->
+<g opacity="0.8">
+<circle cx="4" cy="4" r="0.8" fill="white">
+<animate attributeName="opacity" values="0.8;0.2;0.8" dur="1.5s" repeatCount="indefinite"/>
+<animate attributeName="r" values="0.8;1.2;0.8" dur="1.5s" repeatCount="indefinite"/>
+</circle>
+<circle cx="28" cy="6" r="0.8" fill="white">
+<animate attributeName="opacity" values="0.2;0.8;0.2" dur="1.8s" repeatCount="indefinite"/>
+<animate attributeName="r" values="0.8;1.2;0.8" dur="1.8s" repeatCount="indefinite"/>
+</circle>
+<circle cx="2" cy="22" r="0.8" fill="white">
+<animate attributeName="opacity" values="0.6;0.9;0.6" dur="2.2s" repeatCount="indefinite"/>
+<animate attributeName="r" values="0.8;1.2;0.8" dur="2.2s" repeatCount="indefinite"/>
+</circle>
+<circle cx="30" cy="26" r="0.8" fill="white">
+<animate attributeName="opacity" values="0.3;0.8;0.3" dur="1.7s" repeatCount="indefinite"/>
+<animate attributeName="r" values="0.8;1.2;0.8" dur="1.7s" repeatCount="indefinite"/>
+</circle>
+</g>
+
+<!-- Subtle pulse effect for the whole icon -->
+<circle cx="16" cy="16" r="16" fill="none" stroke="white" stroke-width="0.5" opacity="0.3">
+<animate attributeName="r" values="16;18;16" dur="3s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0.3;0.1;0.3" dur="3s" repeatCount="indefinite"/>
+</circle>
+</svg>

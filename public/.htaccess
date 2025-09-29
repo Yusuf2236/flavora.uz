@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Authorization headerni uzatish
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Mavjud fayl yoki papka bo'lmasa index.php ga yuborish
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]

@@ -1,0 +1,12 @@
+Options -Indexes
+
+RewriteEngine On
+
+# Agar public/ dan boshlangan bo'lsa, o'zgartirmaymiz
+RewriteRule ^public/ - [L]
+
+# Root so'rovini public/ ga yo'naltirish
+RewriteRule ^$ public/ [L]
+
+# Qolgan barcha so'rovlarni public/ ichiga yo'naltirish
+RewriteRule ^(.*)$ public/$1 [L]
