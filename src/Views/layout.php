@@ -9,34 +9,34 @@ $cartCount = count($_SESSION['cart'] ?? []);
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title><?php echo htmlspecialchars($title); ?></title>
-	<link rel="stylesheet" href="/flavor.uz/assets/style.css">
+	<link rel="stylesheet" href="/assets/style.css">
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 	<header class="header">
 		<div class="container">
 			<div class="navbar">
-				<a href="/flavor.uz/" class="logo">
+				<a href="/" class="logo">
 					<i class="fas fa-utensils"></i>
 					<span>Flavor.uz</span>
 				</a>
 				<nav class="nav-links">
-					<a href="/flavor.uz/" class="nav-link">
+					<a href="/" class="nav-link">
 						<i class="fas fa-home"></i>
 						<span>Bosh sahifa</span>
 					</a>
-					<a href="/flavor.uz/menu" class="nav-link">
+					<a href="/menu" class="nav-link">
 						<i class="fas fa-book-open"></i>
 						<span>Menyu</span>
 					</a>
-					<a href="/flavor.uz/cart" class="nav-link cart-link">
+					<a href="/cart" class="nav-link cart-link">
 						<i class="fas fa-shopping-cart"></i>
 						<span>Savat</span>
 						<?php if ($cartCount > 0): ?>
 							<span class="cart-badge"><?php echo $cartCount; ?></span>
 						<?php endif; ?>
 					</a>
-					<a href="/flavor.uz/admin" class="nav-link admin-link">
+					<a href="/admin" class="nav-link admin-link">
 						<i class="fas fa-cog"></i>
 						<span>Admin</span>
 					</a>
@@ -49,9 +49,9 @@ $cartCount = count($_SESSION['cart'] ?? []);
 							<i class="fas fa-chevron-down"></i>
 						</button>
 						<div class="lang-dropdown">
-							<a href="/flavor.uz/lang?lang=uz" class="<?php echo $lang==='uz'?'active':''; ?>">🇺🇿 UZ</a>
-							<a href="/flavor.uz/lang?lang=ru" class="<?php echo $lang==='ru'?'active':''; ?>">🇷🇺 RU</a>
-							<a href="/flavor.uz/lang?lang=en" class="<?php echo $lang==='en'?'active':''; ?>">🇺🇸 EN</a>
+							<a href="/lang?lang=uz" class="<?php echo $lang==='uz'?'active':''; ?>">🇺🇿 UZ</a>
+							<a href="/lang?lang=ru" class="<?php echo $lang==='ru'?'active':''; ?>">🇷🇺 RU</a>
+							<a href="/lang?lang=en" class="<?php echo $lang==='en'?'active':''; ?>">🇺🇸 EN</a>
 						</div>
 					</div>
 					<div class="contact-info">
@@ -86,9 +86,9 @@ $cartCount = count($_SESSION['cart'] ?? []);
 				<div class="footer-section">
 					<h4>Tez havolalar</h4>
 					<ul>
-						<li><a href="/flavor.uz/">Bosh sahifa</a></li>
-						<li><a href="/flavor.uz/menu">Menyu</a></li>
-						<li><a href="/flavor.uz/cart">Savat</a></li>
+						<li><a href="/">Bosh sahifa</a></li>
+						<li><a href="/menu">Menyu</a></li>
+						<li><a href="/cart">Savat</a></li>
 					</ul>
 				</div>
 				<div class="footer-section">
@@ -104,6 +104,6 @@ $cartCount = count($_SESSION['cart'] ?? []);
 		</div>
 	</footer>
 	
-	<script src="/flavor.uz/assets/script.js"></script>
+	<script src="/assets/script.js"></script>
 </body>
 </html>
