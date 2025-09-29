@@ -50,6 +50,7 @@ $router->get('/seed', [\Controllers\SeedController::class, 'run']);
 
 // Locale route
 $router->get('/lang', [\Controllers\LocaleController::class, 'set']);
+$router->get('/lang/', [\Controllers\LocaleController::class, 'set']);
 
 // User routes
 $router->get('/register', [\Controllers\UserController::class, 'registerForm']);
