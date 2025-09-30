@@ -36,11 +36,11 @@
 			</div>
 			
 			<div class="hero-actions">
-				<a href="/flavor.uz/menu" class="btn-primary">
+				<a href="/menu" class="btn-primary">
 					<i class="bi bi-menu-button-wide"></i>
 					<span>Menyuni ko'rish</span>
 				</a>
-				<a href="/flavor.uz/" class="btn-secondary">
+				<a href="/" class="btn-secondary">
 					<i class="bi bi-house"></i>
 					<span>Bosh sahifa</span>
 				</a>
