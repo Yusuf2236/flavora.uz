@@ -7,12 +7,12 @@
 	<?php $activeSlug = $activeSlug ?? ''; $categories = $categories ?? []; ?>
 	<div class="category-filter">
 		<div class="filter-buttons">
-			<a href="/flavor.uz/menu" class="btn <?php echo $activeSlug===''?'btn-primary':'btn-ghost'; ?>">
+			<a href="/menu" class="btn <?php echo $activeSlug===''?'btn-primary':'btn-ghost'; ?>">
 				<i class="fas fa-th"></i>
 				Barchasi
 			</a>
 			<?php foreach ($categories as $c) { $slug=$c['slug']; ?>
-				<a href="/flavor.uz/menu?cat=<?php echo urlencode($slug); ?>" class="btn <?php echo $activeSlug===$slug?'btn-primary':'btn-ghost'; ?>">
+				<a href="/menu?cat=<?php echo urlencode($slug); ?>" class="btn <?php echo $activeSlug===$slug?'btn-primary':'btn-ghost'; ?>">
 					<?php echo htmlspecialchars($c['name']); ?>
 				</a>
 			<?php } ?>
