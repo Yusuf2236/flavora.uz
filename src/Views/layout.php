@@ -36,9 +36,9 @@ $cartCount = count($_SESSION['cart'] ?? []);
 							<span class="cart-badge"><?php echo $cartCount; ?></span>
 						<?php endif; ?>
 					</a>
-					<a href="/admin" class="nav-link admin-link">
-						<i class="fas fa-cog"></i>
-						<span>Admin</span>
+					<a href="/about" class="nav-link">
+						<i class="fas fa-info-circle"></i>
+						<span>Biz haqimizda</span>
 					</a>
 				</nav>
 				<div class="header-actions">
