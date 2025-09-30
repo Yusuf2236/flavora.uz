@@ -29,7 +29,7 @@
 	</div>
 	<div class="hero-image">
 		<div class="card">
-			<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?q=80&w=1200&auto=format&fit=crop" alt="Delicious Food" class="hero-img">
+			<img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=1200&auto=format&fit=crop" alt="Delicious Food" class="hero-img">
 		</div>
 	</div>
 </section>
