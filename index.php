@@ -52,6 +52,9 @@ $router->get('/seed', [\Controllers\SeedController::class, 'run']);
 $router->get('/lang', [\Controllers\LocaleController::class, 'set']);
 $router->get('/lang/', [\Controllers\LocaleController::class, 'set']);
 
+// Contact route
+$router->post('/contact', [\Controllers\AboutController::class, 'contact']);
+
 // User routes
 $router->get('/register', [\Controllers\UserController::class, 'registerForm']);
 $router->post('/register', [\Controllers\UserController::class, 'register']);

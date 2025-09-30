@@ -1,5 +1,19 @@
 <?php use Core\I18n as T; ?>
 
+<?php if (isset($_SESSION['flash'])): ?>
+<div class="flash-message" style="position: fixed; top: 20px; right: 20px; z-index: 9999; background: <?php echo $_SESSION['flash']['type'] === 'success' ? '#28a745' : '#dc3545'; ?>; color: white; padding: 15px 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+    <?php echo htmlspecialchars($_SESSION['flash']['message']); ?>
+</div>
+<script>
+setTimeout(() => {
+    document.querySelector('.flash-message').style.opacity = '0';
+    setTimeout(() => document.querySelector('.flash-message').remove(), 300);
+}, 3000);
+</script>
+<?php 
+unset($_SESSION['flash']);
+endif; 
+?>
 
 <!-- About Hero Section -->
 <section class="about-hero-modern">
@@ -287,18 +301,18 @@
 			</div>
 			
 			<div class="contact-form">
-				<form class="form-content">
+				<form class="form-content" action="/contact" method="POST">
 					<div class="form-group">
 						<label>Ismingiz</label>
-						<input type="text" placeholder="Ismingizni kiriting" required>
+						<input type="text" name="name" placeholder="Ismingizni kiriting" required>
 					</div>
 					<div class="form-group">
 						<label>Email</label>
-						<input type="email" placeholder="Email manzilingizni kiriting" required>
+						<input type="email" name="email" placeholder="Email manzilingizni kiriting" required>
 					</div>
 					<div class="form-group">
 						<label>Xabar</label>
-						<textarea placeholder="Xabaringizni yozing" rows="4" required></textarea>
+						<textarea name="message" placeholder="Xabaringizni yozing" rows="4" required></textarea>
 					</div>
 					<button type="submit" class="btn-primary">
 						<i class="bi bi-send"></i>
@@ -1163,19 +1177,15 @@
 <script>
 // Contact form
 document.querySelector('.form-content').addEventListener('submit', function(e) {
-	e.preventDefault();
-	
 	const btn = this.querySelector('.btn-primary');
 	const originalHTML = btn.innerHTML;
 	
-	btn.innerHTML = '<i class="bi bi-check"></i><span>Xabar yuborildi!</span>';
-	btn.style.background = 'linear-gradient(135deg, #28a745 0%, #20c997 100%)';
+	// Show loading state
+	btn.innerHTML = '<i class="bi bi-hourglass-split"></i><span>Yuborilmoqda...</span>';
+	btn.disabled = true;
 	
-	setTimeout(() => {
-		btn.innerHTML = originalHTML;
-		btn.style.background = 'linear-gradient(135deg, #ff6b6b 0%, #feca57 100%)';
-		this.reset();
-	}, 2000);
+	// Form will submit normally to /contact route
+	// Backend will handle the processing
 });
 
 // Intersection Observer for animations
