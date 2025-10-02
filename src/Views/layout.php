@@ -43,6 +43,25 @@ $cartCount = count($_SESSION['cart'] ?? []);
 						<i class="fas fa-info-circle"></i>
 						<span>Biz haqimizda</span>
 					</a>
+					<?php if (isset($_SESSION['user_id']) && $_SESSION['user_id'] > 0): ?>
+						<a href="/profile" class="nav-link">
+							<i class="fas fa-user"></i>
+							<span><?php echo htmlspecialchars($_SESSION['user_name'] ?? 'Profil'); ?></span>
+						</a>
+						<a href="/logout" class="nav-link">
+							<i class="fas fa-sign-out-alt"></i>
+							<span>Chiqish</span>
+						</a>
+					<?php else: ?>
+						<a href="/login" class="nav-link">
+							<i class="fas fa-sign-in-alt"></i>
+							<span>Kirish</span>
+						</a>
+						<a href="/register" class="nav-link">
+							<i class="fas fa-user-plus"></i>
+							<span>Ro'yxatdan o'tish</span>
+						</a>
+					<?php endif; ?>
 				</nav>
 				<div class="header-actions">
 					<div class="lang-selector">
@@ -92,6 +111,12 @@ $cartCount = count($_SESSION['cart'] ?? []);
 						<li><a href="/">Bosh sahifa</a></li>
 						<li><a href="/menu">Menyu</a></li>
 						<li><a href="/cart">Savat</a></li>
+						<li><a href="/about">Biz haqimizda</a></li>
+						<?php if (isset($_SESSION['user_id']) && $_SESSION['user_id'] > 0): ?>
+							<li><a href="/profile">Profil</a></li>
+						<?php else: ?>
+							<li><a href="/login">Kirish</a></li>
+						<?php endif; ?>
 					</ul>
 				</div>
 				<div class="footer-section">
