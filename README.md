@@ -1,5 +1,10 @@
 # Flavor.uz
 
+[![Deploy](https://github.com/Yusuf2236/flavora.uz/actions/workflows/deploy.yml/badge.svg)](https://github.com/Yusuf2236/flavora.uz/actions/workflows/deploy.yml)
+![PHP](https://img.shields.io/badge/PHP-8+-777BB4?logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/DB-MySQL-4479A1?logo=mysql&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 Oddiy PHP + MySQL asosidagi onlayn restoran start loyihasi (frameworksiz).
 
 ## Talablar
